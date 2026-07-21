@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Optional: Cloudflare edge-specific config if needed
 };
 
 export default nextConfig;
